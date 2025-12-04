@@ -1,0 +1,131 @@
+*{
+    padding:0 ;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f2f4f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+.right{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.sub-container{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 56%;
+}
+.form-control{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px 35px 20px;
+    background: white;
+    box-shadow: 0px 0px 12px grey;
+    border-radius: 8px;
+    gap: 15px;
+    width: 100%;
+}
+.form-control > input{
+    padding: 14px 20px;
+    border: 1px solid grey;
+    outline: none;
+    border-radius: 7px;
+    font-size: 17px;
+}
+.form-control button[type="submit"]{
+    background-color: #0866ff;
+    padding: 12px 20px;
+    color: white;
+    font-size: 19px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.a1{
+    text-align: center;
+    font-size: 14px;
+    text-decoration: none;
+    color: #0866ff;
+}
+.a1:hover{
+    text-decoration: underline;
+}
+.form-control button[type="button"]{
+    padding: 13px 20px;
+    background: green;
+    color: white;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    width: 200px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.container-btn{
+    display: flex;
+    justify-content: center;
+}
+.hr{
+    border-bottom: 1px solid grey;
+}
+.demo-content{
+    display: flex;
+    justify-content: center;
+    gap: 6px
+}
+.demo-content > a,
+.demo-content > span{
+    font-size: 14px;
+}
+.demo-content > a{
+    color-scheme: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+.demo-content > a:hover{
+    text-decoration: underline;
+}
+.form-control > input:focus{
+    border: 1px solid #0866ff;
+}
+
+
+
+
+.left{
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.b11{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    height: 40%;
+    width: 100%;
+}
+.b12 > pre{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    display: flex;
+    height: 10%;
+    justify-content: center;
+    margin: 0px 0px 0px -85px;
+}
+.b2{
+    display: flex;
+    height: 50%;
+}

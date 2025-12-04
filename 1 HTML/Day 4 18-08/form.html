@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="email"> Enter email :</label>
+    <input type="email" name="email" id="email" placeholder="type email here"> <br>
+
+    <label for="DOB"> Enter DOB :</label>
+    <input type="Date" name="DOB" id="DOB" placeholder="select date"> <br>
+
+    <label for="num"> Enter Phone No:</label>
+    <input type="number" name="db_num" id="num" placeholder="Enter Number here"> <br>
+
+    <label for="profile">Select Profile :</label>
+    <input type="file" name="profile" id="profile"> <br>
+
+    <label for="feedback">Give Feedback :</label>
+    <textarea name="db_feedback" id="feedback" rows="5" cols="20"> type your fedback..</textarea> <br>
+
+    <label for="percentage"> select percentage :</label>
+    <input type="range"
+    name="percentage"
+    id="percentage"
+    max="100"
+    min="40" />
+    <span class="s1">68</span> <br>
+
+    <label for="gender">Select Gender :</label>
+    <div id="gender">
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">male</label>
+
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">female</label>
+
+        <input type="radio" name="gender" id="other" value="other">
+        <label for="other">other</label>
+    </div>
+
+    <label for="skills">select skills :</label>
+    <div id="skills">
+        <input type="checkbox" name="skills" id="java" value="java">
+        <label for="java">java</label>
+
+        <input type="checkbox" name="skills" id="python" value="python">
+        <label for="python">python</label>
+
+        <input type="checkbox" name="skills" id="sql" value="sql">
+        <label for="sql">sql</label>
+
+        <input type="checkbox" name="skills" id="javascript" value="javascript">
+        <label for="javascript">javascript</label>
+    </div>
+
+
+    <select name="Country" id="Country">
+        <option value="" selected>select Country</option>
+        <optgroup label="asia">
+            <option value="india">india</option>
+            <option value="russia">russia</option>
+            <option value="thailand">thailand</option>
+        </optgroup>
+
+        <optgroup label="Europe">
+            <option value="germany">germany</option>
+            <option value="france">france</option>
+        </optgroup>
+    </select> <br>
+
+    <button type="submit">Log in</button>
+    <button type="reset">Reset</button>
+    <button type="button">Create an account</button>
+</body>
+</html>

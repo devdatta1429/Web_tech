@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.containerP {
+  height: 200px;
+  width: 200px;
+  background: blueviolet;
+  animation-name: box;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-delay: 2s;
+  animation-timing-function: linear;
+  animation: box 3s linear alternate infinite 3s;
+}
+
+@keyframes box{
+  from {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(200px, -200px) scale(0.7) rotate(3600deg);
+  }
+}
+
+/* 0%{
+    transform:translate(0);
+}
+50%{
+    trasform: translate(200px, 0px) scale(0.6) rotate(1000deg);
+}
+100%{
+    trasform: translate(0px, 200px) scale(0.8) rotate(2000deg);
+} */

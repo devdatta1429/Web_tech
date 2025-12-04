@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.demo{
+    margin-top: 100px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+table{
+    height: 50vh;
+    width: 90vw;
+    margin: auto;
+}
+.classtr{
+    background: green;
+    color: white;
+}
+th,td{
+    padding: 5px;
+    font-weight: normal;
+}
+table,td{
+    border: 1px solid rgb(122, 191, 32);
+    border-collapse: collapse;
+}
+.aadesh{
+    background: grey;
+}

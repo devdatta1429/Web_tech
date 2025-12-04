@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>form-control</title>
+    <link ref="stylesheet" href="form.css">
+</head>
+<body>
+
+    <textarea name="message" id="message" cols="30" rows="10"></textarea>
+    <form class="form-control">
+
+        <input 
+            type="text"
+            name="name"
+            id="username"
+            placeholder="Enter Username"
+        >
+        <input 
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Enter Password"
+        >
+        <input 
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Enter Email"
+        >
+        <input 
+            type="date"
+            name="dob"
+            id="dob"
+            placeholder="Enter DOB"
+        >
+
+        <label for="percentage">Select percentage</label>
+        <input
+            type="range"
+            name="percentage"
+            id="percentage"
+            max="100"
+            min="35"
+        />
+        <span class="display">68</span> <br />
+
+        <label for="skills">Select skills</label>
+        <div id="skills">
+
+            <input type="checkbox" name="skills" id="java" value="Java">
+            <label for="java">Java</label>
+
+            <input type="checkbox" name="skills" id="sql" value="SQL">
+            <label for="sql">SQL</label>
+
+
+            <input type="checkbox" name="skills" id="python" value="Python">
+            <label for="python">Python</label>
+
+
+            <input type="checkbox" name="skills" id="node" value="Node.js">
+            <label for="node">Node.js</label>
+
+
+            <input type="checkbox" name="skills" id="react" value="React">
+            <label for="react">React</label>
+
+            <input type="checkbox" name="skills" id="angular" value="Angular">
+            <label for="angular">Angular</label>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="./js.js"></script>
+</body>
+</html>

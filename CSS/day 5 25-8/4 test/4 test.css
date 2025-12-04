@@ -1,0 +1,52 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 100%;
+}
+.head {
+  width: 100%;
+  background: rgb(252, 251, 251);
+  height: 100px;
+  display: flex;
+  padding: 0 50px;
+}
+
+.a1 {
+  width: 30%;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  cursor: pointer;
+  padding-top: 40px;
+}
+
+.a2 {
+  width: 70%;
+  display: flex;
+  align-items: flex start;
+}
+
+.a2 ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 40px;
+  list-style: none;
+  height: 100%;
+  padding-right: 90px;
+}
+ul > li {
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+/* span {
+  color: #f8981c;
+} */
+.a2 ul li:hover {
+  color: #f8981c;
+}

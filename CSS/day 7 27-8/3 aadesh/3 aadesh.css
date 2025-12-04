@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--bs-body-font-family);
+}
+.container{
+    width: 100%;
+    height: 100vh;
+   
+}
+.main{
+    width: 100%;
+    height: 12%;
+     display: flex;
+    flex-direction: row;
+}
+.main0{
+    height: 100%;
+    width: 3%;
+}
+.main1{
+height: 100%;
+width: 52%;
+display: flex;
+align-items: center;
+justify-content: start;
+}
+.main2{
+height: 100%;
+width: 8%;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+.main3{
+height: 100%;
+width: 8%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.main4{
+height: 100%;
+width: 8%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.main5{
+height: 100%;
+width: 8%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.main6{
+height: 100%;
+width: 13%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.home{
+text-decoration: none;
+color: orange;
+font-weight: bold;
+font-size: 17px;
+cursor: pointer;
+}
+.services{
+    text-decoration: none;
+color: black;
+font-weight: bolder;
+font-size: 17px;
+cursor: pointer;
+}
+.partners{
+text-decoration: none;
+color: black;
+font-weight: bolder;
+font-size: 17px;
+cursor: pointer;
+}
+.articles{
+    text-decoration: none;
+color: black;
+font-weight: bolder;
+font-size: 17px;
+cursor: pointer;
+}
+.btn{
+    color: white;
+    font-weight:bolder;
+    font-size: 17px;
+    background: #f27f3d;
+    height: 45px;width: 150px;
+    border-radius: 23px;
+    border: none;
+    cursor: pointer;
+}
+.partners:hover{
+    color: #f27f3d;
+}
+.articles:hover{
+    color: #f27f3d;
+}
+.services:hover{
+    color: #f27f3d;
+}
+.btn:hover{
+    background: #133864;
+}
+.dropdown{
+    position: absolute;
+  background: red;
+  box-shadow: 100px 10px 10px 100px green;
+  padding: 20px;
+  top: 50px;
+  left: 65%;
+  border-radius: 7px;
+  display: none;
+    
+}
+.unorder{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size:17px ;
+    font-weight: bolder;
+    
+
+}
+.hover-product:hover + .dropdown{
+    display: block;
+}
+
+.dropdown:hover{
+    display: block;
+} 
+ i:hover{
+color: #f27f3d;
+}
+i{
+    cursor: pointer;
+}

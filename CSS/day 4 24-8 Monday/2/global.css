@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 500px;
+    width: 1000px;
+    border:1px solid black ;
+    background-image: url("./lm10.jpg");
+    /* background-size:800px 500px;
+    background-size: contain; */
+    background-size: cover;
+    background-position: center;
+    /* background-repeat: no-repeat;
+    background-color: aqua;
+    background: aqua; */
+    /* background: linear-gradient(to right,red black); */
+}

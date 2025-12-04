@@ -1,0 +1,8 @@
+@import url(.//main.css);
+
+span{
+    color: skyblue;
+    background: green;
+}
+
+p{background: yellow;}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <h3> Registration Form</h3>
+
+        <label for="fname">First Name :</label>
+        <input type="text" name="" id="fname" placeholder="Enter First Name"> <br>
+
+        <label for="lname">Last Name :</label>
+        <input type="text" name="" id="lname" placeholder="Enter Last Name"> <br>
+
+        <label for="email1">Email :</label>
+        <input type="email" name="" id="email1" placeholder="Enter Email Address"> <br>
+
+        <label for="passw">Password :</label>
+        <input type="password" name="" id="passw"> <br>
+
+        <label for="gender1">Gender :</label>
+        <div id="gender1">
+
+            <label for="male">male</label> 
+            <input type="radio" name="gender" id="male" value="male"> <br>
+
+            <label for="female">female</label>
+            <input type="radio" name="gender" id="female" value="female"> <br>
+            
+            <label for="others">others</label>
+            <input type="radio" name="gender" id="others" value="others"> <br>
+
+        </div>
+
+        <label for="age11">Age :</label>
+        <input list="age12" name="database_age" id="age11">
+        <datalist id="age12">
+            <option value="0-10">0-10</option>
+            <option value="10-20">10-20</option>
+            <option value="20-30">20-30</option>
+            <option value="30-40">30-40</option>
+            <option value="40-50">40-50</option>
+            <option value="50-60">50-60</option>
+            <option value="60-70">60-70</option>
+            <option value="70-80">70-80</option>
+            <option value="80-90">80-90</option>
+        </datalist> <br>
+
+        <label for="preference10">preference :</label>
+        <div id="preference10">
+            
+            <input type="checkbox" name="database_pref" id="preference10" value="Acrylic Painting">
+            <label for="Acrylic Painting">Acrylic Painting</label> <br>
+
+            <input type="checkbox" name="database_pref" id="preference10" value="Oil Painting">
+            <label for="Oil Painting">Oil Painting</label> <br>
+
+            <input type="checkbox" name="database_pref" id="preference10" value="Water Color Painting">
+            <label for="water color painting">water color painting</label> <br>
+        </div>
+
+        <label for="occupation">Select occupation :</label>
+        <select name="occupation" id="occupation">
+            <option value="Students" selected>Students</option>
+            <option value="teacher">teacher</option>
+            <option value="service">service</option>
+            <option value="farming">farming</option>
+        </select> <br>
+
+
+        <label for="bio1">Bio</label>
+        <textarea name="db_bio" id="bio1" rows="6" cols="25">share few lines about yourself...</textarea> <br>
+
+        <button type="reset">RESET</button>
+        <button type="submit">SUBMIT</button>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.demo{
+    width: 90%;
+    margin: auto;
+
+}
+
+h3{
+    margin-top: 100px;
+    text-align: center;
+}
+table{
+    height: 80%;
+    width: 100%;
+    margin-top: 15px;
+}
+.headt{
+    background: aqua;
+}
+
+.bodyt{
+    text-align: center;
+}
+.deco{
+    padding: 5px;
+    border-bottom: 1.5px solid rgb(28, 88, 126);
+}
+th,td{
+    padding: 10px ;
+}

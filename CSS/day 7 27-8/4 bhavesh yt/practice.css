@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.main-container {
+  width: 100%;
+  height: 100vh;
+  color: black;
+  display: flex;
+}
+
+.left {
+  width: 15vw;
+  height: 100vh;
+  background: violet;
+}
+.right {
+  width: 85vw;
+  height: 100vh;
+  /* background: rgb(236, 43, 43); */
+}
+.top {
+  height: 9%;
+  width: 100%;
+  /* background: yellow; */
+  display: flex;
+  position: sticky;
+  top: 0px;
+}
+.bottom {
+  height: 7%;
+  width: 100%;
+  /* background: green; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: sticky;
+  top: 50px;
+}
+.btn {
+  background-color: #f2f2f2;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.bottom1 {
+  height: 84%;
+  width: 100%;
+  /* background: blueviolet; */
+}
+
+.blank{
+  width: 15%;
+  background: red;
+}
+.search {
+  width: 45%;
+  height: 60%;
+  /* background: yellowgreen; */
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  border: 2px solid black;
+  border-radius: 60px;
+  margin-top: 10px;
+  padding-right: 10PX;
+}
+.btn1 {
+  height: 90%;
+  width: 92%;
+  /* border-radius: 15px; */
+  border: none;
+  outline: none;
+}
+.mic-icon {
+  width: 5%;
+  height: 100%;
+  /* background: palevioletred; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mic-icon button {
+  height: 70%;
+  width: 70%;
+  border-radius: 20px;
+  background: #f2f2f2;
+  border: none;
+}
+
+.create {
+  width: 25%;
+  height: 100%;
+  /* background: aquamarine; */
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.create button {
+  height: 70%;
+  width: 30%;
+  border-radius: 20px;
+  background: #f2f2f2;
+  border: none;
+}
+
+.bell-icon {
+  width: 5%;
+  height: 100%;
+  /* background: yellowgreen; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bell-icon p {
+  height: 30px;
+}
+.logo {
+  width: 5%;
+  height: 100%;
+  /* background: pink; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo button {
+  font-size: 22px;
+  border-radius: 20px;
+  height: auto;
+  width: 50%;
+  background: #78909c;
+  color: white;
+}
+
+.bottom1 {
+  width: 85vw;
+  height: 90vh;
+  /* background: palegreen; */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.yt-img {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  /* box-shadow: 0px 0px 8px grey; */
+}
+.yt-img h3 {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+}
+.yt-bottom {
+  display: flex;
+}
+/* .create {
+  height: 50%;
+  width: 100%;
+}
+.create button {
+  height: 40px;
+  width: 180px;
+  border-radius: 20px;
+} */

@@ -1,0 +1,21 @@
+.head::first-letter{
+    background: yellow;
+    color:#fff;
+}
+
+.para::first-line{
+    color: blue;
+}
+.head::before{
+    content: "welcome to";
+}
+.head::after{
+    content: "class";
+}
+.para::selection{
+    background: rgb(223, 120, 137);
+    color: white;
+}
+ol > li::marker{
+    color: red;
+}

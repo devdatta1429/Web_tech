@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.backg{
+    background: blue ;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.table{
+    background: whitesmoke;
+    height: 75%;
+    width: 95%
+}
+h1{
+    text-align: center;
+}
+table{
+    width: 100%;
+    border: 2px solid rgb(73, 63, 63);
+    border-collapse: collapse;
+}
+.mag1{
+    background: rgb(22, 30, 26);
+    color: white;
+}
+.mag2{
+    background: white;
+    height: 50vh;
+    text-align: center;
+}
+.mag3{
+    background: grey    ;
+}
+.mag1,.mag2,.mag3{
+    height: 10vh;
+    text-align: center;
+}

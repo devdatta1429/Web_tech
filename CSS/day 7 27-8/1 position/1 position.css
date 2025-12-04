@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box ;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    width: 80%;
+    height: 80vh;
+    border: 1px solid black;
+    position: relative;
+}
+.demo{
+    height: 140px;
+    width: 140px;
+    border: 1px solid black;
+}
+.d1{
+    background: lightcyan;
+    position: static;
+    position: relative;
+    top: 30px;
+    left: 40px;
+    right: 30px;
+    bottom: 0px;
+    position: absolute;
+}
+.d2{
+    background: #ccc;
+    position: fixed;
+    top: 30px;
+    left: 50px;
+}
+.d3{
+    background-color: lightpink;
+    position: absolute;
+}
+

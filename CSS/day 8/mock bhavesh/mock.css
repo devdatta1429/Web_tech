@@ -1,0 +1,166 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.main-container {
+  width: 100%;
+  height: 100vh;
+  font-family: sans-serif;
+  /* background: aqua; */
+}
+.container-top {
+  display: flex;
+  height: 10vh;
+  width: 100%;
+  background: #ffffff;
+}
+.top1 {
+  width: 20%;
+  height: 10vh;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  /* background-color: black; */
+}
+.list {
+  height: 100%;
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: yellowgreen; */
+}
+.list > ul {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  list-style: none;
+  gap: 30px;
+  padding-left: 45px;
+}
+.dropdown1{
+  border: none;
+  outline: none;
+}
+.Blank {
+  height: 100%;
+  width: 20%;
+  /* background: yellow; */
+}
+.button5{
+  border: 1px solid black;
+}
+.Buttons {
+  height: 100%;
+  width: 20%;
+  /* background: purple; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.button1 > button {
+  padding: 10px 30px;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #275df5;
+  border-color: #275df5;
+}
+.button2 > button {
+  padding: 10px 30px;
+  border-radius: 20px;
+  color: white;
+  background: #f05537;
+}
+.dropdown {
+  height: 100%;
+  width: 10%;
+  /* background: peru; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+.dropdown > .dropdown1 {
+  padding: 10px 20px;
+  border-left: 1px solid black;
+}
+
+.abc {
+  width: 100%;
+  height: 90vh;
+  background: #fbfbfd;
+}
+.d1 {
+  height: 60%;
+  width: 100%;
+  /* background: rgb(172, 20, 45); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.d1 h2 {
+  font-size: 50px;
+}
+.d1 span {
+  font-size: 25px;
+}
+
+.d2 {
+  height: 7%;
+  width: 59%;
+  margin: 30px auto;
+  /* background: powderblue; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* border: 1px solid black;
+  border-radius: 30px; */
+}
+.d2 .button5 {
+  background: #fbfbfd;
+  /* background: maroon; */
+  border: none;
+  padding: 10px 290;
+  height: 40px;
+}
+.d2 input {
+  width: 600px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+   outline: none;
+   font-size: 16px;
+  
+}
+.d2 > .button4 {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #275df5;
+}
+.d3 {
+  height: 20%;
+  width: 100%;
+  /* background: #f05537; */
+}
+.down {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  gap: 30px;
+}
+.down button {
+  padding: 10px 10px 10px 0px;
+  border: none;
+  background: #fbfbfd;
+}
+.react{
+  gap: px;
+}

@@ -1,0 +1,116 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+}
+.left {
+  width: 15%;
+  background: lightcyan;
+} 
+.right {
+  width: 85%;
+  background: rgb(8, 81, 81);
+}
+.ytlogo {
+  display: flex;
+  background: red;
+  height: 10%;
+  width: 100%;
+  position: sticky;
+}
+.ytlogo > i {
+  margin-top: 16px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.home {
+  background: magenta;
+  height: 18%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 0.5px solid grey;
+}
+.home1,
+.shorts,
+.subscriptions {
+  display: flex;
+  position: sticky;
+  top: 0;
+}
+.home1 {
+  background: orange;
+  height: 33%;
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: -85px;
+  gap: 20px;
+}
+.shorts {
+  background: yellow;
+  height: 33%;
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: -85px;
+  gap: 20px;
+}
+.subscriptions{
+height: 33%;
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: -35px;
+  gap: 20px;
+}
+
+
+
+
+
+
+
+.input{
+    background: cyan;
+    height: 15%;
+    position: sticky;
+  top: 0;
+}
+.main{
+    /* background: yellowgreen; */
+    border: 1px solid black;
+    display: grid;
+    grid-template-rows: repeat(15, 460px);
+    grid-template-columns: repeat(3, 1fr) ;
+    column-gap: 15px;
+    row-gap: 15px;
+}
+.ytvideo{
+    /* height: 150px;
+    width: 150px; */
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+}
+.video{
+    height: 68%;
+    width: 100%;
+    background: purple;
+}
+.description{
+    height: 32%;
+    width: 100%;
+    background: skyblue;
+}

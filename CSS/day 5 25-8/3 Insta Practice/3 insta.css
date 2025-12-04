@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: white;
+}
+.section{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.container1{
+    height:80vh;
+    width: 100%;
+    display: flex;
+}
+.container2{
+    height:20vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.left{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.right{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.a1{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    align-items: end;
+    margin: 20px 0px -20px 65px;
+
+}
+.a2{
+    height: 55%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+
+}
+.a3{
+    height: 20%;
+    width: 50%;
+}
+.form1{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px 35px 20px;
+    border-radius: 8px;
+    gap: 17px;
+    height: 100%;
+    width: 100%;
+}
+.form1 > input{
+    padding: 10px 6px;
+    font-size: 14px;
+    border: 1px solid rgb(219, 213, 213);
+    border-radius: 3px;
+}
+.form1 > button[type=submit]{
+    background-color: #808dfb;
+    padding: 10px 6px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 17px;
+    color: whitesmoke;
+}
+.hr{
+    height: 20%;
+}
+.forgot,.forgot1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.forgot1{
+    color: black;
+    font-weight: bold;
+    font-size: 17px;
+    text-decoration: none;
+    padding-top: 20px;
+}
+.forgot1:hover{
+    text-decoration: underline;
+}
+.a3{
+    display: flex;
+    gap: 20px;
+    align-items: start;
+    justify-content: center;
+}
+.sign{
+    color: black;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.xyz{
+    color: #0866ff;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    margin: 25px;
+}
+.xyz, .sign , .forgot ,pre{
+    font-family: Arial, Helvetica, sans-serif;}
+.forgot2{
+    font-weight: bold;
+    text-decoration: none;
+    color: rgb(0, 149, 246);
+}
+
+.down{
+    color: #737373;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.list1{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    margin: -30px 100px 0px 100px;
+    cursor: pointer;
+    /* gap: 20px; */
+    text-align: center;
+}
+li:hover{
+    text-decoration: underline;
+}
+.down2{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    cursor: pointer;
+    color: #737373;
+    border: none;
+}
+#language{
+    color: #737373;
+    border: none;
+}

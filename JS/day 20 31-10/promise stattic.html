@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    /* General Page Styling */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Container Styling */
+    .container {
+      border: 1px solid black;
+        max-width: 1000px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Table Styling */
+    table {
+      width: 100%;
+      border: 1px solid black;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    thead {
+      background-color: #0078d7;
+      color: white;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border: 1px solid black;
+      /* border-bottom: 1px solid #ddd; */
+      vertical-align: top;
+    }
+
+    /* Alternate row colors */
+    tbody tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tbody tr:hover {
+      background-color: #f1f7ff;
+    }
+
+    /* Image Styling */
+    td img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      background-color: #fff;
+      padding: 5px;
+    }
+
+    /* Responsive table */
+    @media (max-width: 768px) {
+      table {
+        font-size: 14px;
+      }
+
+      td img {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+</head>
+<body>
+    <div class="container">
+        <h2>users data</h2>
+        <section class="sub"></section>
+    </div>
+
+    <section class="container">
+        <article>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>IMAGE</th>
+                        <th>TITLE</th>
+                        <th>DESCRIPTION</th>
+                        <th>PRICE</th>
+                    </tr>
+                </thead>
+
+                <tbody></tbody>
+            </table>
+        </article>
+    </section>
+
+
+    <script src="./promise static.js"></script>
+</body>
+</html>

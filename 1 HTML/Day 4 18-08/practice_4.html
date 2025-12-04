@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><form action="">
+    <label for="usern">Username :</label>
+    <input type="text" name="db_username" id="usern"> <br>
+
+    <label for="passw">Password :</label>
+    <input type="password" name="db_password" id="passw"> <br>
+    
+    <label for="cityofjob">City of Employment :</label>
+    <input type="text" name="db_city" id="cityofjob"> <br>
+
+    <label for="webserver">Web Server :</label>
+    <select name="db_server" id="webserver">
+        <option value=""selected>--Chooser a server--</option>
+        <option value="HTTP server">HTTP server</option>
+        <option value="node.js">Node.js</option>
+    </select> <br>
+
+    <label for="role">Please specify your role</label>
+    <div id="role">
+        
+        <input type="radio" name="role" id="Admin" value="Admin">
+        <label for="Admin">Admin</label> <br>
+
+        <input type="radio" name="role" id="Engineer" value="Engineer">
+        <label for="Engineer">Engineer</label> <br>
+
+        <input type="radio" name="role" id="Manager" value="Manager">
+        <label for="Manager">Manager</label> <br>
+
+        <input type="radio" name="role" id="Guest" value="Guest">
+        <label for="Guest">Guest</label>
+    </div> <br>
+
+    <label for="sign_on_opt">Single Sign-on to the Following</label>
+    <div id="sign_on_opt">
+
+        <input type="checkbox" name="sign_on_opt" id="Mail" value="Mail">
+        <label for="Mail">Mail</label> <br>
+
+        <input type="checkbox" name="sign_on_opt" id="Payroll" value="Payroll">
+        <label for="Payroll">Payroll</label> <br>
+
+        <input type="checkbox" name="sign_on_opt" id="Self-service" value="Self-service">
+        <label for="Self-service">Self-service</label>
+    </div> <br>
+
+    <button type="submit">Login</button>
+    <button type="reset">Reset</button>
+    </form>
+
+</body>
+</html>
